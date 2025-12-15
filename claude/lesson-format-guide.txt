@@ -1,0 +1,264 @@
+
+Social Ed app for kids
+
+
+
+
+
+
+Choosing development tools for a project
+Last message 2 minutes ago
+Cuedo branding and style guide prompts
+Last message 2 days ago
+Figma design prompt for app
+Last message 2 days ago
+Gamified social skills app for autistic children
+Last message 9 days ago
+Memory
+Only you
+Purpose & context Paul is developing "Cue" (previously explored as "Cuedo"), a gamified social skills learning app for children ages 6-10. The project originated from his mother-in-law Deb's idea, leveraging her expertise as a psychoanalyst to create content that benefits all children while specifically supporting those with developmental needs. Paul collaborates closely with his wife Caroline, who serves as the developer, and Deb, who provides clinical expertise to ensure pedagogically sound content. The app takes a Duolingo-style approach to social skills training, focusing on three core areas: conversation skills, making friends, and handling social conflict. Paul's research revealed a gap in the market - while several apps exist for autism support, none offer a truly gamified, comprehensive social skills training platform. The project is grounded in Temple Grandin's research on visual thinking, emphasizing visual scenarios over abstract rules, building databases of examples, and explaining logical cause-and-effect relationships. The business model centers on subscriptions with a child-facing interface, targeting a 12-week development timeline across six phases from foundation through testing and iteration. Current state Paul has completed extensive foundational work including comprehensive market research, established a "Friendly Anime-Lite" art style, and created substantial visual assets using Nano Banana Pro. The asset library includes complete character sheets for the Real World setting (Maya, Jordan, Eli, Ms. Chen, Sam, plus playable avatars), Gus the blob mascot with world-specific accessories, five backgrounds (school hallway, playground, cafeteria, classroom, living room), and a full UI kit with bouncy, 3D-style buttons. He has successfully set up his development environment, installing Claude Code on his Mac terminal after troubleshooting PATH configuration issues. Paul now has access to his preferred toolchain: Claude Code for scaffolding and autonomous feature development, Cursor for day-to-day coding iteration, and Nano Banana Pro for visual assets. The technical foundation is established with React Native and Expo chosen for cross-platform development. Three comprehensive documentation packages have been created for team alignment: a Lesson Format Guide detailing instructional structure with six lesson types and a three-tier feedback system, a Temple Grandin Research Summary, and a Grandin Principles to App Design document specifically for Deb's clinical review. On the horizon Paul is ready to begin actual development, starting with scaffolding the React Native/Expo project structure. The immediate next steps involve creating the foundational app architecture and implementing the core lesson framework featuring scenario-based learning with multiple choice interactions, immediate feedback, and gamification elements like points, streaks, and progression systems. Beyond the Real World MVP, the project structure includes planned expansion into themed worlds (Dinosaur, Space, Underwater, Animals, and Jungle) where the same social skills lessons can be experienced with different character sets and settings. The technical architecture will initially use local storage, with plans to expand to cloud-based backend services as the app scales. Key learnings & principles Paul has embraced Temple Grandin's core insights about visual thinking and social skills instruction, particularly the importance of using concrete visual scenarios rather than abstract rules. He's learned that effective social skills training requires building databases of examples and explaining logical cause-and-effect relationships in social interactions. Through market research, Paul discovered that while the autism support app space has several players, there's a clear opportunity for a gamified, Duolingo-style approach that serves both neurotypical children and those with developmental needs. The decision to narrow the target age range from 3-16 to 6-10 reflects learning about the importance of focused, age-appropriate content design. Paul has recognized his own preference for visual learning, requesting infographic versions of documents to better understand concepts, which reinforces the visual-first approach of the app design. Approach & patterns Paul demonstrates a methodical, research-driven approach to product development, conducting thorough market analysis before committing to design decisions. He maintains strong attention to technical feasibility throughout the design process, ensuring that creative concepts can be practically implemented. His workflow integrates multiple specialized tools strategically: using Claude's regular chat interface for planning and discussion, Claude Code for file creation and implementation, Cursor for iterative coding work, and Nano Banana Pro for consistent visual asset generation. Paul shows a preference for comprehensive documentation and team alignment, creating detailed guides and summaries for clinical review. The development approach emphasizes visual consistency and child-centered design, with careful attention to creating assets that serve both child users and parent purchasers. Paul iterates thoughtfully on concepts like branding and naming, willing to explore multiple options before settling on final decisions. Tools & resources Paul's primary development stack consists of React Native with Expo for cross-platform mobile development, leveraging his existing web development experience with Cursor. His toolchain includes Claude Code for scaffolding and autonomous development, Cursor for day-to-day coding iteration, and Nano Banana Pro for generating consistent character illustrations and UI elements. He utilizes Claude Max plan with Claude Code access for comprehensive development support, and has established the downloadcuedo.com domain for the project. The visual asset pipeline is built around the "Friendly Anime-Lite" art style with specific prompting strategies for generating character variations needed for code-based animation, including sprite sheets and modular character components.
+
+Last updated 1 day ago
+
+Instructions
+Add instructions to tailor Claude’s responses
+
+Files
+1% of project capacity used
+
+cuedo-brand-guidelines.docx
+237 lines
+
+docx
+
+
+
+lesson-format-guide.docx
+204 lines
+
+docx
+
+
+
+grandin-research-summary.docx
+197 lines
+
+docx
+
+
+
+grandin-principles-to-design.docx
+220 lines
+
+docx
+
+
+Claude
+lesson-format-guide.docx
+6.81 KB •204 lines
+•
+Formatting may be inconsistent from source
+
+Lesson Format Guide
+
+*A framework for designing social skills lessons in our gamified
+learning app*
+
+Lesson Types
+
+Different lesson formats serve different learning purposes. Varying the
+format keeps engagement high and approaches each skill from multiple
+angles.
+
+  ------------------------------------------------------------------------
+  **Type**         **Description**          **Best For**
+  ---------------- ------------------------ ------------------------------
+  **Scenario       Watch a situation        Core decision-making,
+  Response**       unfold, then pick how to practicing responses
+                   respond from multiple    
+                   choices                  
+
+  **Spot the       View a scene and         Recognition skills,
+  Problem**        identify what went wrong understanding mistakes
+
+  **Sequencing**   Put social steps in the  Understanding flow of
+                   correct order            interactions
+
+  **Perspective    See the same situation   Building empathy,
+  Flip**           from the other person\'s understanding impact
+                   point of view            
+
+  **What Happens   Predict the consequence  Cause-and-effect thinking
+  Next**           of a choice              
+
+  **Fill the       Complete what someone    Verbal practice, scripting
+  Blank**          should say in a          responses
+                   situation                
+  ------------------------------------------------------------------------
+
+Standard Lesson Structure
+
+Each lesson follows this general flow. The number of interactions can
+vary based on complexity.
+
+1\. Learning Objective
+
+A single, clear statement of what the child will learn. Keep it specific
+and achievable in one session.
+
+**Example:** \"Recognize when and how to greet someone you know\"
+
+2\. Scenario Setup
+
+Establish the context before any interaction. Include:
+
+-   **Setting:** Where is this happening? (school hallway, playground,
+    home)
+
+-   **Characters:** Who is involved? Use consistent named characters.
+
+-   **Situation:** What\'s happening right now?
+
+-   **Visual description:** What does the illustration show?
+
+3\. Interactions (2-4 per lesson)
+
+Each interaction presents a choice point. A typical lesson has 2-4
+interactions that build on each other or show variations of the same
+skill.
+
+**Interaction components:**
+
+-   **Question/Prompt:** What is the child being asked to do or decide?
+
+-   **Choices:** 3-4 options, each plausible
+
+-   **Feedback for each choice:** Explains the outcome and why
+
+4\. Lesson Completion
+
+Wrap up with:
+
+-   Points/XP awarded
+
+-   Brief summary of what was learned (1-2 sentences)
+
+-   Unlock message for next lesson
+
+Designing Choices
+
+Choices are not simply right or wrong. Use a spectrum:
+
+  ------------------------------------------------------------------------
+  **Rating**   **Meaning**        **Feedback Tone**
+  ------------ ------------------ ----------------------------------------
+  ✓            Best response      Affirming. Explains what made it good.
+
+  △            Okay, not ideal    Acknowledges what was good, suggests
+                                  improvement.
+
+  ✗            Not recommended    Explains why this doesn\'t work, without
+                                  shaming.
+  ------------------------------------------------------------------------
+
+Feedback Writing Guidelines
+
+-   **Always explain why.** Don\'t just say \"good job\" --- say what
+    made it work.
+
+-   **Show consequences.** How does the other person feel? What happens
+    next?
+
+-   **Use the character\'s name.** \"Maya might feel ignored\" not
+    \"they might feel ignored.\"
+
+-   **Keep it short.** 1-2 sentences maximum.
+
+-   **Never shame.** Frame negatives as learning opportunities.
+
+Example Lesson: Greeting Someone
+
+**Skill area:** Conversation Skills
+
+**Position:** Lesson 1 of 10
+
+**Learning objective:** Recognize when and how to greet someone you know
+
+Scenario Setup
+
+-   **Setting:** School hallway, morning
+
+-   **Characters:** Player character, classmate Maya
+
+-   **Situation:** Maya walks toward you and makes eye contact
+
+-   **Visual:** Two kids in hallway. Maya smiling, speech bubble shows
+    \"Hi!\"
+
+Interaction 1: What do you do?
+
+  -----------------------------------------------------------------------
+  **Choice**             **Feedback**
+  ---------------------- ------------------------------------------------
+  A\) Say \"Hi Maya!\"   ✓ Nice! You said hi back and used her name.
+                         That\'s friendly.
+
+  B\) Keep walking, say  ✗ Maya might feel ignored. When someone says hi,
+  nothing                it\'s good to say hi back.
+
+  C\) Say \"Hi\"         △ You said hi, which is good! Next time try
+  quietly, look down     looking at Maya --- it helps her know you\'re
+                         talking to her.
+  -----------------------------------------------------------------------
+
+Interaction 2: Initiating a greeting
+
+*New scenario:* Jordan walks by looking at his phone, doesn\'t say
+anything.
+
+**Question:** Should you say hi to Jordan?
+
+  -----------------------------------------------------------------------
+  **Choice**             **Feedback**
+  ---------------------- ------------------------------------------------
+  A\) Yes, say \"Hey     ✓ You can say hi first! Jordan might not have
+  Jordan!\"              seen you. Starting a greeting is friendly.
+
+  B\) No, wait for him   △ That\'s okay too --- but you can also say hi
+  first                  first. You don\'t have to wait.
+
+  C\) No, he\'s busy     △ He might be busy, but a quick \"hey\" usually
+                         isn\'t a bother. Most people like being noticed.
+  -----------------------------------------------------------------------
+
+Interaction 3: Who to greet
+
+*New scenario:* School entrance. You see: your teacher Ms. Chen, a kid
+you don\'t know, and your friend Eli.
+
+**Question:** Who would you say hi to?
+
+  -----------------------------------------------------------------------
+  **Choice**             **Feedback**
+  ---------------------- ------------------------------------------------
+  A\) Just Eli           △ Eli would like that! You could also wave to
+                         Ms. Chen since you know her.
+
+  B\) Eli and Ms. Chen   ✓ Good thinking! You greeted people you know.
+                         You don\'t have to greet strangers.
+
+  C\) Everyone           △ That\'s very friendly! It\'s also fine to just
+                         greet people you know.
+
+  D\) Nobody             ✗ When you see people you know, a small wave or
+                         \"hi\" helps them feel noticed.
+  -----------------------------------------------------------------------
+
+Lesson Completion
+
+-   **Points:** +15 XP
+
+-   **Summary:** \"You practiced greeting people. Saying hi to people
+    you know helps them feel noticed and starts conversations.\"
+
+-   **Unlock:** Next lesson --- \"Responding to a Greeting\"

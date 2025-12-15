@@ -1,0 +1,257 @@
+
+Social Ed app for kids
+
+
+
+
+
+
+Choosing development tools for a project
+Last message 2 minutes ago
+Cuedo branding and style guide prompts
+Last message 2 days ago
+Figma design prompt for app
+Last message 2 days ago
+Gamified social skills app for autistic children
+Last message 9 days ago
+Memory
+Only you
+Purpose & context Paul is developing "Cue" (previously explored as "Cuedo"), a gamified social skills learning app for children ages 6-10. The project originated from his mother-in-law Deb's idea, leveraging her expertise as a psychoanalyst to create content that benefits all children while specifically supporting those with developmental needs. Paul collaborates closely with his wife Caroline, who serves as the developer, and Deb, who provides clinical expertise to ensure pedagogically sound content. The app takes a Duolingo-style approach to social skills training, focusing on three core areas: conversation skills, making friends, and handling social conflict. Paul's research revealed a gap in the market - while several apps exist for autism support, none offer a truly gamified, comprehensive social skills training platform. The project is grounded in Temple Grandin's research on visual thinking, emphasizing visual scenarios over abstract rules, building databases of examples, and explaining logical cause-and-effect relationships. The business model centers on subscriptions with a child-facing interface, targeting a 12-week development timeline across six phases from foundation through testing and iteration. Current state Paul has completed extensive foundational work including comprehensive market research, established a "Friendly Anime-Lite" art style, and created substantial visual assets using Nano Banana Pro. The asset library includes complete character sheets for the Real World setting (Maya, Jordan, Eli, Ms. Chen, Sam, plus playable avatars), Gus the blob mascot with world-specific accessories, five backgrounds (school hallway, playground, cafeteria, classroom, living room), and a full UI kit with bouncy, 3D-style buttons. He has successfully set up his development environment, installing Claude Code on his Mac terminal after troubleshooting PATH configuration issues. Paul now has access to his preferred toolchain: Claude Code for scaffolding and autonomous feature development, Cursor for day-to-day coding iteration, and Nano Banana Pro for visual assets. The technical foundation is established with React Native and Expo chosen for cross-platform development. Three comprehensive documentation packages have been created for team alignment: a Lesson Format Guide detailing instructional structure with six lesson types and a three-tier feedback system, a Temple Grandin Research Summary, and a Grandin Principles to App Design document specifically for Deb's clinical review. On the horizon Paul is ready to begin actual development, starting with scaffolding the React Native/Expo project structure. The immediate next steps involve creating the foundational app architecture and implementing the core lesson framework featuring scenario-based learning with multiple choice interactions, immediate feedback, and gamification elements like points, streaks, and progression systems. Beyond the Real World MVP, the project structure includes planned expansion into themed worlds (Dinosaur, Space, Underwater, Animals, and Jungle) where the same social skills lessons can be experienced with different character sets and settings. The technical architecture will initially use local storage, with plans to expand to cloud-based backend services as the app scales. Key learnings & principles Paul has embraced Temple Grandin's core insights about visual thinking and social skills instruction, particularly the importance of using concrete visual scenarios rather than abstract rules. He's learned that effective social skills training requires building databases of examples and explaining logical cause-and-effect relationships in social interactions. Through market research, Paul discovered that while the autism support app space has several players, there's a clear opportunity for a gamified, Duolingo-style approach that serves both neurotypical children and those with developmental needs. The decision to narrow the target age range from 3-16 to 6-10 reflects learning about the importance of focused, age-appropriate content design. Paul has recognized his own preference for visual learning, requesting infographic versions of documents to better understand concepts, which reinforces the visual-first approach of the app design. Approach & patterns Paul demonstrates a methodical, research-driven approach to product development, conducting thorough market analysis before committing to design decisions. He maintains strong attention to technical feasibility throughout the design process, ensuring that creative concepts can be practically implemented. His workflow integrates multiple specialized tools strategically: using Claude's regular chat interface for planning and discussion, Claude Code for file creation and implementation, Cursor for iterative coding work, and Nano Banana Pro for consistent visual asset generation. Paul shows a preference for comprehensive documentation and team alignment, creating detailed guides and summaries for clinical review. The development approach emphasizes visual consistency and child-centered design, with careful attention to creating assets that serve both child users and parent purchasers. Paul iterates thoughtfully on concepts like branding and naming, willing to explore multiple options before settling on final decisions. Tools & resources Paul's primary development stack consists of React Native with Expo for cross-platform mobile development, leveraging his existing web development experience with Cursor. His toolchain includes Claude Code for scaffolding and autonomous development, Cursor for day-to-day coding iteration, and Nano Banana Pro for generating consistent character illustrations and UI elements. He utilizes Claude Max plan with Claude Code access for comprehensive development support, and has established the downloadcuedo.com domain for the project. The visual asset pipeline is built around the "Friendly Anime-Lite" art style with specific prompting strategies for generating character variations needed for code-based animation, including sprite sheets and modular character components.
+
+Last updated 1 day ago
+
+Instructions
+Add instructions to tailor Claude’s responses
+
+Files
+1% of project capacity used
+
+cuedo-brand-guidelines.docx
+237 lines
+
+docx
+
+
+
+lesson-format-guide.docx
+204 lines
+
+docx
+
+
+
+grandin-research-summary.docx
+197 lines
+
+docx
+
+
+
+grandin-principles-to-design.docx
+220 lines
+
+docx
+
+
+Claude
+grandin-research-summary.docx
+6.99 KB •197 lines
+•
+Formatting may be inconsistent from source
+
+Temple Grandin: Visual Thinking & Social Skills
+
+*Research summary for the social skills learning app project*
+
+Background
+
+Temple Grandin is a professor of animal science at Colorado State
+University, an autism advocate, and one of the most prominent autistic
+voices in the world. Diagnosed as a child in the 1950s when doctors
+recommended institutionalization, she went on to earn a PhD,
+revolutionize the livestock industry, and write several influential
+books about how autistic minds work.
+
+Her key works include:
+
+-   *Thinking in Pictures: My Life with Autism* (1995) --- Her memoir
+    describing how she processes information visually
+
+-   *The Autistic Brain: Helping Different Kinds of Minds
+    Succeed* (2013) --- Combines neuroscience research with practical
+    guidance
+
+-   *Unwritten Rules of Social Relationships* (2005, with Sean Barron)
+    --- Identifies ten core rules for navigating social situations
+
+-   *Visual Thinking: The Hidden Gifts of People Who Think in Pictures,
+    Patterns, and Abstractions* (2022)
+
+The Three Types of Thinkers
+
+Grandin\'s research identifies three distinct cognitive styles.
+Understanding these is essential for designing learning experiences that
+work for different minds.
+
+  -------------------------------------------------------------------------
+  **Type**            **How They Think**       **Strengths**
+  ------------------- ------------------------ ----------------------------
+  **Photo-Realistic   Think in detailed,       Design, problem-solving,
+  Visual Thinkers**   specific images --- like art, mechanics, visualizing
+                      photographs or video     how things work
+                      clips. When asked to     
+                      picture a \"church       
+                      steeple,\" they see a    
+                      specific steeple on a    
+                      specific church, not a   
+                      generic image.           
+
+  **Pattern           Think in abstract        Engineering, programming,
+  Thinkers**          patterns and systems.    music, math, system design
+                      More mathematically      
+                      inclined. See            
+                      relationships and        
+                      structures.              
+
+  **Verbal/Word       Think primarily in       Writing, research,
+  Thinkers**          language. Process        accumulating knowledge,
+                      information through      verbal reasoning
+                      words and facts.         
+  -------------------------------------------------------------------------
+
+**Key insight:** Not every autistic child is a visual thinker. Our app
+should accommodate all three types, though visual approaches will likely
+be the primary mode given our format.
+
+How Grandin Learned Social Rules
+
+Grandin describes learning social skills as building a \"database\" of
+examples. Because she doesn\'t intuitively absorb social norms, she had
+to:
+
+1.  **Observe specific situations** --- not abstract rules, but concrete
+    examples of what happened and why
+
+2.  **Store them as visual memories** --- like video clips she could
+    search and reference
+
+3.  **Use logic to connect cause and effect** --- understanding
+    consequences rather than relying on intuition
+
+4.  **Build up patterns across many examples** --- recognizing that the
+    same skill applies in variations
+
+She contrasts her logical approach with Sean Barron (her co-author), who
+was more emotionally driven and had a harder time because he made up his
+own rules rather than learning from observed patterns.
+
+The Ten Unwritten Rules of Social Relationships
+
+From her book with Sean Barron, these are the core principles they
+identified through decades of learning:
+
+5.  **Rules are not absolute.** They are situation-based and
+    people-based.
+
+6.  **Not everything is equally important** in the grand scheme of
+    things.
+
+7.  **Everyone in the world makes mistakes.** It doesn\'t have to ruin
+    your day.
+
+8.  **Honesty is different than diplomacy.** Knowing what to say is as
+    important as knowing when to say it.
+
+9.  **Being polite is appropriate in any situation.**
+
+10. **Not everyone who is nice to me is my friend.**
+
+11. **People act differently in public than they do in private.**
+
+12. **Know when you\'re turning people off.**
+
+13. **\"Fitting in\" is often tied to looking and sounding like you fit
+    in.**
+
+14. **People are responsible for their own behaviors.**
+
+Grandin\'s Teaching Recommendations
+
+Use Teachable Moments
+
+From her website: \"When a mistake in social manners is made, never
+scream \'NO, stop it, quit it or cut it out.\' Instead give the
+instruction in a calm voice.\"
+
+Examples she gives:
+
+-   Eating mashed potatoes with hands → \"Use your fork\"
+
+-   Wiping mouth with hand → \"Use your napkin\"
+
+**Application:** Feedback in our app should give the correct behavior,
+not just say \"wrong.\"
+
+Stretch Outside Comfort Zone
+
+\"You have to stretch these kids just outside their comfort zone to help
+them develop. Give them choices of \'stretching\' activities.\"
+
+She emphasizes practical experiences: paper routes, ordering food at a
+lunch counter, doing jobs in the neighborhood. The skills must be
+practiced in real situations, not just learned abstractly.
+
+**Application:** Consider prompts for real-world practice after
+completing lessons.
+
+Use Fixations as Motivators
+
+\"Fixations can be tremendous motivators. Teachers need to use fixations
+to motivate instead of trying to stamp them out. A narrow, fixated
+interest needs to be broadened into constructive activities.\"
+
+**Application:** Allow customization/themes that connect to child\'s
+interests.
+
+Visual Supports Work
+
+Research she cites shows that autistic individuals process even
+word-based tasks in visual parts of the brain. Picture schedules, social
+stories with illustrations, and visual patterns all improve
+comprehension.
+
+**Application:** Show, don\'t tell. Illustrated scenarios should carry
+the weight of instruction.
+
+Key Quotes
+
+*On visual thinking:* \"I think in pictures. Words are like a second
+language to me. I translate both spoken and written words into
+full-color movies, complete with sound, which run like a VCR tape in my
+head.\"
+
+*On why social rules are hard:* \"People with autism have trouble
+learning things that cannot be thought about in pictures.\"
+
+*On the value of different minds:* \"If by some magic, autism had been
+eradicated from the face of the Earth, then men would still be
+socializing in front of a wood fire at the entrance to a cave.\"
+
+*On neurodiversity:* \"The world needs all kinds of minds.\"
+
+Sources
+
+-   Temple Grandin\'s official website: templegrandin.com
+
+-   TED Talk: \"The World Needs All Kinds of Minds\" (2010)
+
+-   NPR Interview: \"Autism advocate Temple Grandin on supporting
+    different ways of thinking\" (2023)
+
+-   MIT News: \"Temple Grandin: Look at what people can do, not what
+    they can\'t\" (2015)
+
+-   Autism Research Institute: \"Temple Grandin: Inside ASD\"
+
+-   Academic paper: \"How does visual thinking work in the mind of a
+    person with autism?\" --- grandin.com

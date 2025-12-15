@@ -1,0 +1,280 @@
+
+Social Ed app for kids
+
+
+
+
+
+
+Choosing development tools for a project
+Last message 2 minutes ago
+Cuedo branding and style guide prompts
+Last message 2 days ago
+Figma design prompt for app
+Last message 2 days ago
+Gamified social skills app for autistic children
+Last message 9 days ago
+Memory
+Only you
+Purpose & context Paul is developing "Cue" (previously explored as "Cuedo"), a gamified social skills learning app for children ages 6-10. The project originated from his mother-in-law Deb's idea, leveraging her expertise as a psychoanalyst to create content that benefits all children while specifically supporting those with developmental needs. Paul collaborates closely with his wife Caroline, who serves as the developer, and Deb, who provides clinical expertise to ensure pedagogically sound content. The app takes a Duolingo-style approach to social skills training, focusing on three core areas: conversation skills, making friends, and handling social conflict. Paul's research revealed a gap in the market - while several apps exist for autism support, none offer a truly gamified, comprehensive social skills training platform. The project is grounded in Temple Grandin's research on visual thinking, emphasizing visual scenarios over abstract rules, building databases of examples, and explaining logical cause-and-effect relationships. The business model centers on subscriptions with a child-facing interface, targeting a 12-week development timeline across six phases from foundation through testing and iteration. Current state Paul has completed extensive foundational work including comprehensive market research, established a "Friendly Anime-Lite" art style, and created substantial visual assets using Nano Banana Pro. The asset library includes complete character sheets for the Real World setting (Maya, Jordan, Eli, Ms. Chen, Sam, plus playable avatars), Gus the blob mascot with world-specific accessories, five backgrounds (school hallway, playground, cafeteria, classroom, living room), and a full UI kit with bouncy, 3D-style buttons. He has successfully set up his development environment, installing Claude Code on his Mac terminal after troubleshooting PATH configuration issues. Paul now has access to his preferred toolchain: Claude Code for scaffolding and autonomous feature development, Cursor for day-to-day coding iteration, and Nano Banana Pro for visual assets. The technical foundation is established with React Native and Expo chosen for cross-platform development. Three comprehensive documentation packages have been created for team alignment: a Lesson Format Guide detailing instructional structure with six lesson types and a three-tier feedback system, a Temple Grandin Research Summary, and a Grandin Principles to App Design document specifically for Deb's clinical review. On the horizon Paul is ready to begin actual development, starting with scaffolding the React Native/Expo project structure. The immediate next steps involve creating the foundational app architecture and implementing the core lesson framework featuring scenario-based learning with multiple choice interactions, immediate feedback, and gamification elements like points, streaks, and progression systems. Beyond the Real World MVP, the project structure includes planned expansion into themed worlds (Dinosaur, Space, Underwater, Animals, and Jungle) where the same social skills lessons can be experienced with different character sets and settings. The technical architecture will initially use local storage, with plans to expand to cloud-based backend services as the app scales. Key learnings & principles Paul has embraced Temple Grandin's core insights about visual thinking and social skills instruction, particularly the importance of using concrete visual scenarios rather than abstract rules. He's learned that effective social skills training requires building databases of examples and explaining logical cause-and-effect relationships in social interactions. Through market research, Paul discovered that while the autism support app space has several players, there's a clear opportunity for a gamified, Duolingo-style approach that serves both neurotypical children and those with developmental needs. The decision to narrow the target age range from 3-16 to 6-10 reflects learning about the importance of focused, age-appropriate content design. Paul has recognized his own preference for visual learning, requesting infographic versions of documents to better understand concepts, which reinforces the visual-first approach of the app design. Approach & patterns Paul demonstrates a methodical, research-driven approach to product development, conducting thorough market analysis before committing to design decisions. He maintains strong attention to technical feasibility throughout the design process, ensuring that creative concepts can be practically implemented. His workflow integrates multiple specialized tools strategically: using Claude's regular chat interface for planning and discussion, Claude Code for file creation and implementation, Cursor for iterative coding work, and Nano Banana Pro for consistent visual asset generation. Paul shows a preference for comprehensive documentation and team alignment, creating detailed guides and summaries for clinical review. The development approach emphasizes visual consistency and child-centered design, with careful attention to creating assets that serve both child users and parent purchasers. Paul iterates thoughtfully on concepts like branding and naming, willing to explore multiple options before settling on final decisions. Tools & resources Paul's primary development stack consists of React Native with Expo for cross-platform mobile development, leveraging his existing web development experience with Cursor. His toolchain includes Claude Code for scaffolding and autonomous development, Cursor for day-to-day coding iteration, and Nano Banana Pro for generating consistent character illustrations and UI elements. He utilizes Claude Max plan with Claude Code access for comprehensive development support, and has established the downloadcuedo.com domain for the project. The visual asset pipeline is built around the "Friendly Anime-Lite" art style with specific prompting strategies for generating character variations needed for code-based animation, including sprite sheets and modular character components.
+
+Last updated 1 day ago
+
+Instructions
+Add instructions to tailor Claude’s responses
+
+Files
+1% of project capacity used
+
+cuedo-brand-guidelines.docx
+237 lines
+
+docx
+
+
+
+lesson-format-guide.docx
+204 lines
+
+docx
+
+
+
+grandin-research-summary.docx
+197 lines
+
+docx
+
+
+
+grandin-principles-to-design.docx
+220 lines
+
+docx
+
+
+Claude
+grandin-principles-to-design.docx
+7.43 KB •220 lines
+•
+Formatting may be inconsistent from source
+
+Grandin Principles → App Design
+
+*Mapping Temple Grandin\'s research to specific design decisions --- for
+Deb\'s clinical review*
+
+Purpose of This Document
+
+This document translates Temple Grandin\'s research on visual thinking
+and social skills instruction into concrete design decisions for our
+app. We\'re looking for Deb\'s clinical input on whether these
+translations are sound, what we might be missing, and where her
+psychoanalytic expertise suggests different approaches.
+
+Principle 1: Visual Over Abstract
+
+What Grandin Says
+
+Grandin processes information as \"full-color movies\" and describes her
+memory as a searchable database of specific visual examples. Abstract
+rules don\'t stick --- concrete, illustrated scenarios do. Research
+shows autistic individuals process even word-based tasks in visual brain
+regions.
+
+Design Decision
+
+-   Every lesson is built around illustrated scenarios, not written
+    rules
+
+-   Characters are named and consistent across lessons (Maya, Jordan,
+    Eli, etc.)
+
+-   Settings are specific and recognizable (school hallway, playground,
+    cafeteria)
+
+-   Visual feedback shows consequences --- character expressions change
+    based on choices
+
+-   Minimal text; illustrations carry the instructional weight
+
+**Question for Deb:** Is there a risk of being too visual-dependent?
+Should we include more verbal/auditory elements for kids who aren\'t
+visual thinkers?
+
+Principle 2: Building a \"Database\" of Examples
+
+What Grandin Says
+
+She learned social rules by accumulating many specific examples and then
+recognizing patterns across them. Each new situation gets compared to
+stored \"video clips\" of similar situations. The more examples, the
+better the pattern recognition.
+
+Design Decision
+
+-   Each skill is taught through multiple variations, not a single
+    \"correct\" scenario
+
+-   Greeting lesson example: greeting a friend, greeting a teacher,
+    greeting when someone doesn\'t notice you, deciding who to greet in
+    a group
+
+-   Review/practice modes that bring back previous scenarios in new
+    combinations
+
+-   Spaced repetition to reinforce pattern recognition over time
+
+**Question for Deb:** How many variations are enough before moving to a
+new skill? Is there research on optimal repetition for social skills
+specifically?
+
+Principle 3: Logic and Cause-Effect, Not Intuition
+
+What Grandin Says
+
+Grandin\'s approach was logical: she observed consequences and made
+rational decisions to follow rules. She didn\'t \"feel\" what was right
+--- she reasoned it out. Her feedback to teachers: explain WHY, don\'t
+just say \"no\" or \"good job.\"
+
+Design Decision
+
+-   All feedback explains the reason, not just the outcome
+
+-   \"Maya might feel ignored\" rather than \"That\'s wrong\"
+
+-   \"Using her name is friendly because\...\" rather than \"Good job!\"
+
+-   Show the other person\'s reaction visually (facial expression, body
+    language)
+
+-   \"What Happens Next\" lesson type specifically builds cause-effect
+    thinking
+
+**Question for Deb:** How do we balance logical explanation with not
+over-explaining? At what point does explanation become condescending or
+counterproductive?
+
+Principle 4: Rules Are Not Black and White
+
+What Grandin Says
+
+Her first \"unwritten rule\": rules are situation-based and
+people-based. The same action might be right in one context and wrong in
+another. This is one of the hardest things for autistic individuals to
+learn.
+
+Design Decision
+
+-   Three-tier choice feedback: Best (✓), Okay (△), Not recommended (✗)
+
+-   Multiple \"acceptable\" answers in most scenarios
+
+-   Partial credit responses acknowledged positively: \"That\'s okay too
+    --- but you could also\...\"
+
+-   Context variations show same skill applied differently (greeting a
+    friend vs. greeting a teacher)
+
+-   Never shame \"wrong\" answers --- frame as learning
+
+**Question for Deb:** Does the nuance of \"okay but not ideal\" confuse
+kids, or is it essential for realistic social understanding? How do we
+teach flexibility without creating anxiety about \"getting it right\"?
+
+Principle 5: Stretch Outside Comfort Zone
+
+What Grandin Says
+
+\"You have to stretch these kids just outside their comfort zone.\" She
+criticizes overprotection and emphasizes that skills must be practiced
+in real situations, not just learned abstractly. She learned by doing
+--- ordering at a lunch counter, having a paper route, interacting with
+neighbors.
+
+Design Decision
+
+-   \"Try It\" prompts after lessons suggest real-world practice
+
+-   Example: After greeting lesson, prompt \"Next time you see a friend
+    at school, try saying hi and using their name!\"
+
+-   Optional check-in: \"Did you try it? How did it go?\"
+
+-   Parent/caregiver companion feature to support real-world practice
+
+**Question for Deb:** How directive should we be about real-world
+practice? Is this something parents should guide, or can kids
+self-direct? What\'s appropriate for the 6-10 age range?
+
+Principle 6: Use Interests as Motivators
+
+What Grandin Says
+
+\"Fixations can be tremendous motivators.\" Rather than trying to
+eliminate intense interests, use them to engage. Her drawing fixation
+became her career in facility design. Her cattle obsession led to
+revolutionizing the industry.
+
+Design Decision
+
+-   Customizable character/avatar appearance
+
+-   Theme options that connect to common interests (animals, space,
+    vehicles, etc.)
+
+-   Collectibles and rewards that tap into collecting instinct
+
+-   Potential: scenarios that incorporate the child\'s selected
+    interests
+
+**Question for Deb:** How deep should personalization go? Should the
+core social scenarios stay \"neutral\" while rewards/cosmetics are
+personalized, or should we let interests influence the learning content
+itself?
+
+Summary: Principles to Features
+
+  -----------------------------------------------------------------------
+  **Grandin Principle**      **App Feature**
+  -------------------------- --------------------------------------------
+  Visual over abstract       Illustrated scenarios, named characters,
+                             visual feedback
+
+  Database of examples       Multiple variations per skill, spaced
+                             repetition, review modes
+
+  Logic and cause-effect     Feedback explains WHY, shows consequences
+                             visually
+
+  Rules are contextual       Three-tier feedback, multiple acceptable
+                             answers, no shaming
+
+  Stretch comfort zone       \"Try It\" prompts, parent companion
+                             features
+
+  Use interests as           Customizable themes, collectibles,
+  motivators                 interest-based personalization
+  -----------------------------------------------------------------------
+
+Open Questions for Clinical Review
+
+Beyond the specific questions above, we\'d value Deb\'s perspective on:
+
+1.  **Age appropriateness:** Are there developmental considerations for
+    our 6-10 target range that Grandin\'s work (which often focuses on
+    older children/adults) doesn\'t address?
+
+2.  **Clinical validity:** Are there other frameworks or research we
+    should incorporate alongside Grandin\'s visual thinking approach?
+
+3.  **Scope:** We\'ve identified three skill areas (conversation, making
+    friends, handling conflict). Are these the right starting points?
+    What\'s missing?
+
+4.  **Harm avoidance:** Are there ways this approach could backfire or
+    cause harm that we should design against?
+
+5.  **Parent involvement:** How much should parents be involved in the
+    child\'s learning? What\'s the right boundary?

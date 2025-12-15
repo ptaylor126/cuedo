@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "Cuedo",
+    "slug": "cuedo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#6B4EE6"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.cuedo.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo.png",
+        "backgroundColor": "#6B4EE6"
+      },
+      "package": "com.cuedo.app"
+    },
+    "web": {
+      "favicon": "./assets/logo.png",
+      "bundler": "metro"
+    }
+  }
+}
